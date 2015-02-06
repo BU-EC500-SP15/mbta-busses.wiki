@@ -4,6 +4,7 @@
 - Hua Li
 - Reva Scharf
 - Huy Le
+- Yue Zhang
 
 ### Advisor
 - Ata Turk
